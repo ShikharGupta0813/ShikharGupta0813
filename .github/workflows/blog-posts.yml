@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://shikhargupta.hashnode.dev/rss.xml,https://dev.to/feed/shikhar_gupta_4ecf7b4255e"
+          feed_list: "https://shikhargupta.hashnode.dev/rss.xml"   # add dev.to back after the first dev.to post: ,https://dev.to/feed/shikhar_gupta_4ecf7b4255e
           max_post_count: 5
           remove_duplicates: true
           template: "- ✍️ [$title]($url) <sub>· $date</sub>$newline"
